@@ -1,0 +1,11 @@
+[package]
+name = "wireplex"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+boringtun = "0.6"
+clap = { version = "4.5.51", features = ["derive"] }
+tokio = { version = "1.48", features = ["rt", "rt-multi-thread", "macros"] }
+tracing = "0.1.41"
+tracing-subscriber = "0.3.20"
